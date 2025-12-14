@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jayd's Travel Journal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #488c74;
+      color: white;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Banner / Intro Section */
+    .banner {
+      background-image: url('https://images.unsplash.com/photo-1544778896-f361697857e0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8TWFsZGl2ZXMlMjBsYW5kc2NhcGV8ZW58MHx8MHx8fDA%3D');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .banner p {
+      max-width: 600px;
+      margin: auto;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    /* Destinations Section */
+    #destinations {
+      padding: 40px 20px;
+    }
+
+    #destinations h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .destination-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin-top: 0;
+    }
+
+    .card-content ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .card-content li {
+      background: #ecf0f1;
+      display: inline-block;
+      margin: 5px;
+      padding: 5px 10px;
+      border-radius: 15px;
+      font-size: 0.9em;
+    }
+
+    /* Gallery Section */
+    #gallery {
+      padding: 40px 20px;
+      background: #eef5f9;
+    }
+
+    #gallery h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 200px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    /* Contact Section */
+    #contact {
+      padding: 40px 20px;
+    }
+
+    #contact h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    input, textarea, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    button {
+      background-color: #488c74;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #488c74;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #488c74;
+      color: white;
+    }
+
+    /* Responsive Grid Layout */
+    @media (min-width: 600px) {
+      .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .destination-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jayd's Travel Journal</h1>
+    <nav>
+      <a href="#intro">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="banner" id="intro">
+    <h2>Welcome to My Travel Journal</h2>
+    <p>Hi, I’m Jayd — always hungry for new experiences and excited to explore what the world has to offer!</p>
+  </section>
+
+  <section id="destinations">
+    <h2>Featured Destinations</h2>
+    <div class="destination-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1592298483937-d76c1a24dbca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8SHVuemElMjB2YWxsZXl8ZW58MHx8MHx8fDA%3D" alt="Kyoto, Japan">
+        <div class="card-content">
+          <h3>Hunza Valley, Pakistan</h3>
+          <p>Hunza Valley in Pakistan is a stunning mountain paradise tucked away in the far north of Gilgit Baltistan. Surrounded by the towering peaks of the Karakoram like Rakaposhi and Ultar Sar, the valley feels peaceful, clean, and almost unreal in its beauty. Crystal blue rivers, terraced fields, and ancient stone villages give it a timeless charm.</p>
+          <ul>
+            <li>Best food: Chapshuro</li>
+            <li>Culture: Harvest Festival</li>
+            <li>Fun fact: Highest paved international border crossing in the world</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1732871351320-db418d43e5aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fEt5b3RvJTIwamFwYW58ZW58MHx8MHx8fDA%3D" alt="Lisbon, Portugal">
+        <div class="card-content">
+          <h3>Kyoto, Japan</h3>
+          <p>Kyoto, Japan, is a city where tradition and tranquility feel almost woven into the air. Once the imperial capital, it’s filled with centuries-old temples, quiet shrines, and wooden teahouses that make you feel like you’ve stepped back in time.</p>
+          <ul>
+            <li>Best food: Kyo-Kaiseki</li>
+            <li>Culture: Gion Matsuri Festival</li>
+            <li>Fun fact: Kyoto has 1,600 temples</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8TWFsZGl2ZXN8ZW58MHx8MHx8fDA%3D" alt="Queenstown, New Zealand">
+        <div class="card-content">
+          <h3>Maldives</h3>
+          <p>The Maldives feels like a dream scattered across the Indian Ocean tiny islands with soft white sand, crystal clear turquoise water, and palm trees swaying in warm, gentle breezes.</p>
+          <ul>
+            <li>Best food: Mas Huni</li>
+            <li>Culture: Bodu Beru Traditional Music</li>
+            <li>Fun fact: Lowest lying country in the world</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Highlights</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1592875146220-b769961ebe54?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8SHVuemElMjB2YWxsZXl8ZW58MHx8MHx8fDA%3D" alt="Mountain Lake">
+      <img src="https://plus.unsplash.com/premium_photo-1690957591806-95a2b81b1075?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8S3lvdG8lMjBqYXBhbnxlbnwwfHwwfHx8MA%3D%3D" alt="Ocean Cliff">
+      <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bWFsZGl2ZXN8ZW58MHx8MHx8fDA%3D" alt="Sunset Beach">
+      <img src="https://images.unsplash.com/photo-1663134695525-7c05259d3b74?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8SHVuemElMjB2YWxsZXl8ZW58MHx8MHx8fDA%3D" alt="City Lights">
+      <img src="https://plus.unsplash.com/premium_photo-1673285285994-6bfff235db97?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjl8fEt5b3RvJTIwamFwYW58ZW58MHx8MHx8fDA%3D" alt="Street Musician">
+      <img src="https://images.unsplash.com/photo-1503125210483-8b1d12bccdbe?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fE1hbGRpdmVzfGVufDB8fDB8fHww" alt="Market">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Feedback</h2>
+    <form>
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Jayd's Travel Journal — Thanks for visiting my journal!</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
